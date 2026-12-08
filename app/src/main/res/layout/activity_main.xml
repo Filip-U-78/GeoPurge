@@ -55,31 +55,41 @@
             android:textColor="#FFFFFF"
             android:visibility="gone" />
 
-        <LinearLayout
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            android:text="Eksponaty"
+            android:textColor="#263442"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="8dp"
+            android:text="Trzymaj telefon przed sobą i obróć się powoli wokół własnej osi — strzałki wskażą kierunek do eksponatów. Dotknij eksponatu, aby zobaczyć opis."
+            android:textColor="#71808E"
+            android:textSize="14sp" />
+
+        <ScrollView
             android:layout_width="match_parent"
             android:layout_height="0dp"
-            android:layout_weight="1"
-            android:gravity="center"
-            android:orientation="vertical"
-            android:padding="32dp">
+            android:layout_weight="1">
 
-            <TextView
-                android:layout_width="wrap_content"
+            <LinearLayout
+                android:id="@+id/exhibitList"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Podejdź do eksponatu"
-                android:textColor="#263442"
-                android:textSize="24sp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:gravity="center"
-                android:text="Przyłóż telefon blisko oznaczenia przy eksponacie, aby zobaczyć jego opis."
-                android:textColor="#71808E"
-                android:textSize="16sp" />
-        </LinearLayout>
+                android:orientation="vertical"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:paddingTop="4dp" />
+        </ScrollView>
 
         <TextView
             android:id="@+id/debugText"

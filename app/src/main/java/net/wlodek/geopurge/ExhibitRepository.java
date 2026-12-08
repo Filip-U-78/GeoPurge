@@ -8,7 +8,10 @@ import org.json.JSONObject;
 import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.Collections;
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
 
 /** Wczytuje assets/exhibits.json: UUID beaconów, progi sygnału i eksponaty. */
@@ -19,6 +22,7 @@ public class ExhibitRepository {
     public final int exitRssi;
 
     private final Map<Integer, Exhibit> byKey = new HashMap<>();
+    private final List<Exhibit> ordered = new ArrayList<>();
 
     private ExhibitRepository(byte[] uuidBytes, int enterRssi, int exitRssi) {
         this.uuidBytes = uuidBytes;
@@ -32,6 +36,11 @@ public class ExhibitRepository {
 
     public Exhibit find(int key) {
         return byKey.get(key);
+    }
+
+    /** Wszystkie eksponaty w kolejności z pliku JSON. */
+    public List<Exhibit> all() {
+        return Collections.unmodifiableList(ordered);
     }
 
     public static ExhibitRepository load(Context context) throws Exception {
@@ -75,6 +84,7 @@ public class ExhibitRepository {
                     o.optString("image", "")
             );
             repo.byKey.put(key(e.major, e.minor), e);
+            repo.ordered.add(e);
         }
 
         return repo;

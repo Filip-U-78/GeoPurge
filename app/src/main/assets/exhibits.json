@@ -1,7 +1,7 @@
 {
   "uuid": "B9407F30-F5F8-466E-AFF9-25556B57FE6D",
-  "enterRssi": -30,
-  "exitRssi": -40,
+  "enterRssi": -50,
+  "exitRssi": -58,
   "exhibits": [
     {
       "major": 1,
@@ -14,14 +14,14 @@
       "major": 1,
       "minor": 2,
       "title": "Zbroja rycerska",
-      "description": "Zbroja płytowa z XVI wieku. Opis eksponatu wpisz tutaj.",
+      "description": "Pełna zbroja płytowa z połowy XVI wieku, wykonana najprawdopodobniej w jednym z warsztatów płatnerskich w Norymberdze. Składa się z ponad dwustu stalowych elementów połączonych nitami i skórzanymi rzemieniami, a cała waży około 25 kilogramów.\n\nWbrew popularnym wyobrażeniom rycerz w takiej zbroi mógł swobodnie chodzić, dosiadać konia, a nawet podnieść się z ziemi bez pomocy. Ciężar rozkładał się równomiernie na całe ciało, a ruchome lamy na ramionach i kolanach zapewniały dużą swobodę ruchu.\n\nNa napierśniku widać trawioną dekorację roślinną i ślady pozłoty, co świadczy o tym, że zbroja należała do zamożnego właściciela i służyła także celom reprezentacyjnym, np. podczas turniejów.\n\n(Opis przykładowy: zastąp go prawdziwym tekstem kuratora.)",
       "image": ""
     },
     {
       "major": 1,
       "minor": 3,
       "title": "Mapa dawnej Polski",
-      "description": "Ręcznie kolorowana mapa z XVII wieku. Opis eksponatu wpisz tutaj.",
+      "description": "Ręcznie kolorowana mapa Rzeczypospolitej Obojga Narodów, wydana w Amsterdamie w pierwszej połowie XVII wieku. Powstała na podstawie wcześniejszych prac polskich kartografów i przez dziesięciolecia była jednym z najdokładniejszych przedstawień ziem polskich i litewskich.\n\nMapę odbito z miedziorytu, a następnie barwiono ręcznie akwarelą: granice województw zaznaczono różnymi kolorami, a lasy, rzeki i góry oddano drobnymi symbolami. W narożnikach znajdują się ozdobne kartusze z herbami i alegorycznymi postaciami.\n\nWarto przyjrzeć się zapisowi nazw miejscowości — wiele z nich brzmi inaczej niż dziś, a niektóre miasta zaznaczone na mapie już nie istnieją.\n\n(Opis przykładowy: zastąp go prawdziwym tekstem kuratora.)",
       "image": ""
     }
   ]

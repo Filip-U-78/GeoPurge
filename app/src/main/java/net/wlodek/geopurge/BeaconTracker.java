@@ -87,6 +87,15 @@ public class BeaconTracker {
         return current;
     }
 
+    /** Uśrednione RSSI danego beacona albo null, gdy jest poza zasięgiem. */
+    public Double averageRssi(int key, long now) {
+        return average(key, now);
+    }
+
+    public Integer getCurrentKey() {
+        return current;
+    }
+
     public Integer getBestKey() {
         return bestKey;
     }
