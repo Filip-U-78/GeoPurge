@@ -1,0 +1,28 @@
+{
+  "uuid": "B9407F30-F5F8-466E-AFF9-25556B57FE6D",
+  "enterRssi": -50,
+  "exitRssi": -58,
+  "exhibits": [
+    {
+      "major": 1,
+      "minor": 1,
+      "title": "Wazon z okresu Ming",
+      "description": "Porcelanowy wazon w kształcie butelki, wykonany w XV wieku w jednym z cesarskich warsztatów w Jingdezhen. Biała, półprzezroczysta porcelana zdobiona jest podszkliwną kobaltową błękitną dekoracją: falistymi wstęgami, motywem kwiatowym i pasami wokół szyjki oraz podstawy.\n\nKobalt sprowadzano wówczas z Persji, a jego intensywny kolor uzyskiwano w bardzo wysokiej temperaturze wypału, powyżej 1300°C. Takie naczynia były symbolem prestiżu i trafiały do dworów oraz na zagraniczne rynki, m.in. do Europy i na Bliski Wschód.\n\nDo dziś zachowało się niewiele podobnych wazonów w tak dobrym stanie, a ich dekoracja uchodzi za wzór dla późniejszej porcelany w całym świecie.\n\n(Opis przykładowy: zastąp go prawdziwym tekstem kuratora.)",
+      "image": "wazon.png"
+    },
+    {
+      "major": 1,
+      "minor": 2,
+      "title": "Zbroja rycerska",
+      "description": "Pełna zbroja płytowa z połowy XVI wieku, wykonana najprawdopodobniej w jednym z warsztatów płatnerskich w Norymberdze. Składa się z ponad dwustu stalowych elementów połączonych nitami i skórzanymi rzemieniami, a cała waży około 25 kilogramów.\n\nWbrew popularnym wyobrażeniom rycerz w takiej zbroi mógł swobodnie chodzić, dosiadać konia, a nawet podnieść się z ziemi bez pomocy. Ciężar rozkładał się równomiernie na całe ciało, a ruchome lamy na ramionach i kolanach zapewniały dużą swobodę ruchu.\n\nNa napierśniku widać trawioną dekorację roślinną i ślady pozłoty, co świadczy o tym, że zbroja należała do zamożnego właściciela i służyła także celom reprezentacyjnym, np. podczas turniejów.\n\n(Opis przykładowy: zastąp go prawdziwym tekstem kuratora.)",
+      "image": ""
+    },
+    {
+      "major": 1,
+      "minor": 3,
+      "title": "Mapa dawnej Polski",
+      "description": "Ręcznie kolorowana mapa Rzeczypospolitej Obojga Narodów, wydana w Amsterdamie w pierwszej połowie XVII wieku. Powstała na podstawie wcześniejszych prac polskich kartografów i przez dziesięciolecia była jednym z najdokładniejszych przedstawień ziem polskich i litewskich.\n\nMapę odbito z miedziorytu, a następnie barwiono ręcznie akwarelą: granice województw zaznaczono różnymi kolorami, a lasy, rzeki i góry oddano drobnymi symbolami. W narożnikach znajdują się ozdobne kartusze z herbami i alegorycznymi postaciami.\n\nWarto przyjrzeć się zapisowi nazw miejscowości — wiele z nich brzmi inaczej niż dziś, a niektóre miasta zaznaczone na mapie już nie istnieją.\n\n(Opis przykładowy: zastąp go prawdziwym tekstem kuratora.)",
+      "image": ""
+    }
+  ]
+}
